@@ -602,9 +602,17 @@ export default function App() {
         <div className="max-w-[1400px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-8">
           <a
             href="#espacio-trabajo"
-            className="font-display text-lg font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0"
+            className="inline-flex items-center gap-3 whitespace-nowrap shrink-0"
           >
-            RigorMath
+            <img
+              src="/assets/aistudio/image_6ee4091d.png"
+              alt="Logo ecca.edu"
+              className="h-6 w-auto object-contain"
+            />
+            <span className="h-5 w-px bg-slate-200" aria-hidden="true" />
+            <span className="font-display text-lg font-bold tracking-tight text-slate-900">
+              eccaMath
+            </span>
           </a>
 
           <nav
@@ -1132,7 +1140,14 @@ export default function App() {
 
       <footer className="border-t border-slate-200 bg-white mt-12">
         <div className="max-w-[1400px] mx-auto px-4 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-500">
-          <span>RigorMath · Verificación simbólica Nerdamer CAS, graficador y química molecular 2D/3D</span>
+          <div className="inline-flex items-center gap-2.5">
+            <img
+              src="/assets/aistudio/image_6ee4091d.png"
+              alt="ecca.edu"
+              className="h-4 w-auto object-contain opacity-90"
+            />
+            <span>eccaMath · Verificación simbólica Nerdamer CAS, graficador y química molecular 2D/3D</span>
+          </div>
           <span>MathJax v3 SVG · Three.js 3D · 300 DPI PNG · OOXML .docx</span>
         </div>
       </footer>
