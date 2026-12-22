@@ -1,0 +1,6 @@
+{
+  "name": "RigorMath",
+  "description": "Traductor, verificador algebraico CAS y exportador matemático de lenguaje natural a LaTeX, SVG vectorial, PNG 300 DPI y Word.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
